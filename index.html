@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrderWords Puzzle — Legal</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #ffffff;
+      color: #1a1a1a;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      padding-bottom: 60px;
+    }
+
+    header {
+      padding: 28px 32px 18px;
+      border-bottom: 1px solid #e8e8e8;
+    }
+    header h1 { font-size: 1.1rem; font-weight: 700; color: #111; }
+    header p  { font-size: 0.8rem; color: #999; margin-top: 3px; }
+
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .doc { padding: 44px 0 0; }
+    .doc + .doc {
+      margin-top: 48px;
+      border-top: 2px solid #e8e8e8;
+      padding-top: 48px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #111;
+      margin-bottom: 4px;
+    }
+    .doc-meta { font-size: 0.82rem; color: #999; margin-bottom: 20px; }
+
+    .section { margin-top: 22px; }
+    .section-title {
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 7px;
+    }
+
+    p { font-size: 0.95rem; color: #333; margin-bottom: 10px; }
+    ul { padding-left: 22px; margin-bottom: 10px; }
+    li { font-size: 0.95rem; color: #333; margin-bottom: 6px; }
+    ul ul { margin-top: 4px; margin-bottom: 4px; }
+
+    a { color: #1a73e8; }
+
+    /* ── Medical disclaimer box ──────────────────────────── */
+    .medical-disclaimer {
+      background: #fff8f0;
+      border: 2px solid #e8a820;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .medical-disclaimer .disclaimer-title {
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: #b57d00;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .medical-disclaimer p {
+      font-size: 0.93rem;
+      color: #5a3e00;
+      margin-bottom: 6px;
+    }
+    .medical-disclaimer p:last-child { margin-bottom: 0; }
+
+    .view-link {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1a73e8;
+      border: 1px solid #c6dafc;
+      padding: 7px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .view-link:hover { background: #f0f5ff; }
+
+    footer {
+      max-width: 740px;
+      margin: 48px auto 0;
+      padding: 22px 32px 0;
+      border-top: 1px solid #e8e8e8;
+      font-size: 0.82rem;
+      color: #aaa;
+    }
+
+    @media (max-width: 560px) {
+      main, footer { padding-left: 18px; padding-right: 18px; }
+      header { padding: 20px 18px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>OrderWords Puzzle</h1>
+  <p>Legal Information &nbsp;·&nbsp; com.michaelnketia.orderwords &nbsp;·&nbsp; Developed by Michael Nketia</p>
+</header>
+
+<main>
+
+  <!-- ═══════════════════════════════════════════════
+       1. PRIVACY POLICY
+  ════════════════════════════════════════════════ -->
+  <div class="doc" id="privacy">
+
+    <h2>1. Privacy Policy</h2>
+    <p class="doc-meta">Effective Date: June 18, 2024</p>
+
+    <div class="section">
+      <p class="section-title">1. Introduction</p>
+      <p>
+        OrderWords Puzzle ("we," "us," or "our"), developed by Michael Nketia,
+        respects your privacy. This Privacy Policy explains how we handle
+        information within our mobile application.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">2. Information We Collect</p>
+
+      <ul>
+        <li>
+          <strong>Non-Personal Data (stored locally on your device only):</strong>
+          We collect game-related data stored exclusively on your device, including
+          high scores, unlocked levels, completed levels, solved words (your Word
+          Vault — up to 400 entries with definitions, pronunciations, parts of
+          speech, and example sentences), daily streak records (current streak and
+          all-time longest streak), badge progress, fastest completion times per
+          level, and app settings such as custom background images per screen,
+          chosen tile font style, dark or light mode preference, and audio
+          preferences. This data is never transmitted to our servers.
+        </li>
+
+        <li>
+          <strong>Medical Specialty Content:</strong> The app includes a Medical
+          Specialty word pack containing nursing and clinical terminology with
+          morpheme breakdowns (prefix, root, combining vowel, and suffix),
+          clinical definitions, nursing elaborations, and educational tips. This
+          content is stored locally as JSON asset files bundled with the app. No
+          personal health information is collected from the user. The medical
+          content is used solely for educational vocabulary building and is not
+          connected to any health records system.
+        </li>
+
+        <li>
+          <strong>Word Chain Progress:</strong> When you play a level, the app
+          records which sub-words you solved before the main word and whether the
+          level was completed perfectly without hints. This data is stored locally
+          only.
+        </li>
+
+        <li>
+          <strong>Resumable Play:</strong> The app automatically saves the exact
+          state of your current puzzle, including tile positions, level index, and
+          daily challenge progress, using local SharedPreferences storage. This
+          data is never transmitted externally.
+        </li>
+
+        <li>
+          <strong>Storage Permission — Saving Images to Gallery:</strong> When you
+          use the Wallpaper Preview feature and choose to save a word wallpaper to
+          your device gallery, the app requests permission to write to your
+          device's external storage or media collection. The image is saved
+          directly to your gallery. We do not upload, transmit, or retain any
+          copy of this image on any server.
+        </li>
+
+        <li>
+          <strong>Share Word Card:</strong> When you use the Share Word Card
+          feature, the app generates a high-quality PNG image of your solved word
+          using a secure Android FileProvider. This file is cached temporarily on
+          your device and shared only through the app you choose. We do not
+          receive, store, or transmit this image.
+        </li>
+
+        <li>
+          <strong>Audio and Text-to-Speech:</strong> The app integrates Google's
+          Text-to-Speech engine to read word definitions, pronunciations, and
+          examples aloud. The TTS engine operates locally on your device. We do
+          not record, capture, or transmit any audio from or to the user.
+        </li>
+
+        <li>
+          <strong>No Personal Identifiable Information (PII):</strong> The app
+          does not collect your name, email address, phone number, or any other
+          information that directly identifies you as a person. However,
+          third-party services integrated into the app — specifically Google
+          AdMob and Firebase — may use device identifiers such as the Android
+          Advertising ID to provide advertising and analytics services. This is
+          governed by Google's own privacy policy.
+        </li>
+
+        <li>
+          <strong>Permissions:</strong>
+          <ul>
+            <li>
+              <em>INTERNET and ACCESS_NETWORK_STATE:</em> For ad delivery,
+              crash reporting, and providing links to legal documentation.
+            </li>
+            <li>
+              <em>POST_NOTIFICATIONS:</em> To send Daily Word reminders and
+              Achievement Reinforcement notifications upon level completion.
+            </li>
+            <li>
+              <em>WRITE_EXTERNAL_STORAGE / Media permissions:</em> To save
+              word wallpaper images to your device gallery when you choose to
+              do so.
+            </li>
+            <li>
+              <em>Battery Optimization:</em> To ensure the reliability of the
+              Daily Word notification scheduler powered by WorkManager.
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <strong>Third-Party SDKs:</strong>
+          <ul>
+            <li>
+              <strong>Google AdMob:</strong> Used for displaying bottom banner
+              ads, intermittent interstitial ads, and optional rewarded video
+              ads. AdMob may collect and use device identifiers including the
+              Android Advertising ID to serve personalized or non-personalized
+              ads. GDPR consent is managed through the Google User Messaging
+              Platform (UMP) SDK.
+            </li>
+            <li>
+              <strong>Firebase Analytics:</strong> Collects anonymous usage
+              statistics such as screens visited, level completion rates, and
+              session duration to help us improve app features. No personally
+              identifiable information is collected.
+            </li>
+            <li>
+              <strong>Firebase Crashlytics:</strong> Collects anonymous crash
+              reports including device model, OS version, and stack traces to
+              ensure app stability. No personal data is included in crash
+              reports.
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <p class="section-title">3. Data Storage</p>
+      <p>
+        All gameplay progress and vocabulary data are stored <strong>locally</strong>
+        on your device using Android SharedPreferences and internal storage,
+        managed by the <code>GamePreferences</code> class. Word lists across all
+        difficulty tiers and the Medical Specialty word pack are loaded from JSON
+        asset files bundled with the app via the <code>WordRepository</code>. We
+        do not maintain a central database of your personal identity, name, or
+        email address. The core gameplay and Word Vault are <strong>fully
+        functional offline</strong>, as all word data is stored locally.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">4. Third-Party Services</p>
+      <p>The App integrates the following third-party services:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob</strong> — in-app advertising. Privacy policy:
+          <a href="https://policies.google.com/privacy" target="_blank"
+             rel="noopener">https://policies.google.com/privacy</a>
+        </li>
+        <li>
+          <strong>Firebase Analytics</strong> — anonymous usage analytics.
+          Privacy policy:
+          <a href="https://firebase.google.com/support/privacy" target="_blank"
+             rel="noopener">https://firebase.google.com/support/privacy</a>
+        </li>
+        <li>
+          <strong>Firebase Crashlytics</strong> — anonymous crash reporting.
+        </li>
+        <li>
+          <strong>Google Text-to-Speech</strong> — local audio pronunciation.
+          No audio data is transmitted.
+        </li>
+        <li>
+          <strong>External Links:</strong> Links to our other apps (StudyLoop,
+          CopyShare) or legal pages. Once you leave the App, we are not
+          responsible for the privacy practices of external sites.
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <p class="section-title">5. Home Screen Widget</p>
+      <p>
+        The app includes an optional Android home screen widget that displays
+        words from your Word Vault on your device home screen for passive
+        learning. The widget reads locally stored Word Vault data only. No data
+        is transmitted externally as a result of using the widget.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">6. Children's Privacy</p>
+      <p>
+        Our App is intended for a general audience. We do not knowingly collect
+        personal information from children under 13. If you are a parent or
+        guardian and believe your child has provided us with personal data,
+        please contact us and we will delete it immediately.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">7. Changes to This Policy</p>
+      <p>
+        We may update our Privacy Policy from time to time. You are advised to
+        review the Settings section of the App periodically for any changes.
+        Continued use of the App after changes are posted constitutes your
+        acceptance of the updated policy.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">8. Contact Us</p>
+      <p>
+        If you have questions, contact us at:
+        <a href="mailto:michaelnketia37@gmail.com">michaelnketia37@gmail.com</a>
+      </p>
+    </div>
+
+    <a class="view-link"
+       href="https://michaelnketia37-netizen.github.io/OrderWordsPuzzle-Legal/privacy"
+       target="_blank" rel="noopener">
+      View Full Policy on GitHub ↗
+    </a>
+
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       2. TERMS OF USE
+  ════════════════════════════════════════════════ -->
+  <div class="doc" id="terms">
+
+    <h2>2. Terms of Use</h2>
+    <p class="doc-meta">Last Updated: June 18, 2024</p>
+
+    <div class="section">
+      <p class="section-title">1. Acceptance of Terms</p>
+      <p>
+        By downloading or using OrderWords Puzzle, you agree to be bound by
+        these Terms of Use. If you do not agree, do not use the App.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">2. License to Use</p>
+      <p>
+        We grant you a personal, non-exclusive, non-transferable, limited
+        license to use OrderWords Puzzle for personal, non-commercial
+        entertainment and educational purposes on a device you own or control.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">3. Medical Disclaimer</p>
+
+      <div class="medical-disclaimer">
+        <p class="disclaimer-title">⚕ Important Medical Disclaimer</p>
+        <p>
+          The medical and nursing terminology content provided in OrderWords
+          Puzzle — including clinical definitions, nursing elaborations,
+          morpheme breakdowns, pronunciation guides, and educational tips —
+          is intended <strong>for educational and entertainment purposes
+          only.</strong>
+        </p>
+        <p>
+          This content is <strong>NOT a substitute for professional medical
+          advice, diagnosis, or treatment.</strong> It is designed for
+          students, learners, and healthcare professionals seeking to build
+          their medical vocabulary, and is <strong>not intended for clinical
+          decision-making.</strong>
+        </p>
+        <p>
+          Always seek the advice of a qualified healthcare provider with any
+          questions you may have regarding a medical condition. Never
+          disregard professional medical advice or delay seeking it because
+          of something you have read in this application.
+        </p>
+        <p>
+          The developer, Michael Nketia, makes no representations or
+          warranties of any kind, express or implied, about the completeness,
+          accuracy, reliability, or suitability of the medical content for
+          any clinical purpose.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">4. Intellectual Property</p>
+      <p>
+        All app content is the exclusive property of <strong>Michael
+        Nketia</strong> and is protected by international copyright law.
+        This includes without limitation:
+      </p>
+      <ul>
+        <li>
+          The <strong>sliding tile puzzle engine</strong> — a word-ordering
+          system where users solve puzzles by sliding letters into correct
+          horizontal or vertical sequences, with grid sizes scaling up to 9×9.
+        </li>
+        <li>
+          The <strong>word chain mechanic</strong> — whereby players solve a
+          progressive sequence of sub-words extracted from the letters of a
+          main vocabulary word before the main word is revealed.
+        </li>
+        <li>
+          The <strong>Dynamic Chaos Logic</strong> (Pure Chaos mode) — an
+          engine feature that randomly scatters letter tiles for a higher
+          challenge than traditional lane-based puzzles.
+        </li>
+        <li>
+          The <strong>adaptive background image system</strong> — which
+          displays unique themed background images on the Home, Game, Level
+          Selection, Daily Challenge, and Word Reveal screens.
+        </li>
+        <li>
+          The <strong>Medical Specialty word pack</strong> — including the
+          original compilation of nursing and clinical terminology entries,
+          their morpheme block structures, clinical definitions, nursing
+          elaborations, and educational tips organised by word length and
+          medical category.
+        </li>
+        <li>
+          The <strong>Easy Read Mode</strong>, the <strong>Share Word
+          Card</strong> feature and its eight colour themes, the
+          <strong>Word Vault</strong>, the <strong>Wallpaper Preview</strong>
+          feature, the <strong>Home Screen Widget</strong>, the
+          <strong>Streak and Badge system</strong>, the <strong>Daily
+          Challenge</strong>, and the <strong>Text-to-Speech</strong>
+          integration.
+        </li>
+        <li>
+          The original <strong>400+ word vocabulary library</strong> across
+          four difficulty tiers (Easy, Medium, Hard, Very Hard), including
+          all definitions, pronunciations, example sentences, and
+          algorithmically generated sub-word chains.
+        </li>
+        <li>
+          The UI design, branding, typography selections (Cinzel, Bebas Neue,
+          Rajdhani, and others), and all visual assets.
+        </li>
+      </ul>
+      <p>
+        You may not decompile, reverse engineer, or attempt to extract the
+        source code of the App.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">5. User Conduct</p>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Use the App for any illegal purpose.</li>
+        <li>Interfere with the App's security features.</li>
+        <li>Automate the gameplay via bots or scripts.</li>
+        <li>
+          Reproduce, redistribute, or commercially exploit Share Word Card
+          images, word wallpapers, Word Vault content, or any other content
+          generated by the App without prior written permission.
+        </li>
+        <li>
+          Use the medical terminology content for clinical decision-making,
+          patient diagnosis, or professional medical practice without
+          independent verification from qualified healthcare professionals.
+        </li>
+        <li>
+          Misuse the Text-to-Speech or notification features to extract,
+          copy, or redistribute the App's vocabulary content at scale.
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <p class="section-title">6. Educational Content Accuracy</p>
+      <p>
+        While we strive for accuracy in all definitions, pronunciations,
+        examples, morpheme breakdowns, clinical definitions, and nursing
+        elaborations provided throughout the App — including in Easy Read
+        word reveal screens, Daily Challenge notifications, Achievement
+        Reinforcement notifications, Word Vault entries, and Text-to-Speech
+        audio output — all content is provided "as is" for educational and
+        entertainment purposes only.
+      </p>
+      <p>
+        We do not guarantee the linguistic or absolute clinical accuracy of
+        any word data. The sub-words presented during the word chain mechanic
+        are algorithmically generated from the letters of the main vocabulary
+        word and are provided for gameplay and learning enrichment only. The
+        medical content is compiled for vocabulary education and must not be
+        used as a reference for clinical practice.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">7. Personalization Features</p>
+      <p>
+        The App provides personalization options including system-wide Dark
+        and Light mode support, visual background customization for multiple
+        screens, multiple artistic tile font choices, adaptive layout options,
+        and the ability to save word wallpaper images to your device gallery.
+        These features are provided for personal use only and do not affect
+        ownership of the underlying content.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">8. Disclaimers &amp; Limitation of Liability</p>
+      <ul>
+        <li>The App is provided on an "AS IS" and "AS AVAILABLE" basis.</li>
+        <li>
+          We are not liable for any data loss (e.g. if you clear the app
+          cache, reset your device, or uninstall the App) or for any damages
+          resulting from the use or inability to use the App.
+        </li>
+        <li>
+          We are not liable for any harm, loss, or damage arising from
+          reliance on the medical or nursing terminology content for clinical
+          purposes. The medical disclaimer in Section 3 applies in full.
+        </li>
+        <li>
+          <strong>Battery/Background Activity:</strong> The user acknowledges
+          that opting into Unrestricted Background Activity is a device-level
+          setting and we are not responsible for any impact on device battery
+          life.
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <p class="section-title">9. Advertisements</p>
+      <p>
+        The App displays advertisements served by Google AdMob using a
+        non-intrusive strategy: bottom banner ads during gameplay,
+        intermittent interstitial ads between levels, and optional rewarded
+        video ads that grant three bonus hints per video watched. Watching
+        rewarded ads is entirely voluntary. Your interactions with advertisers
+        are solely between you and the third party.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">10. Termination</p>
+      <p>
+        We reserve the right to terminate your access to the App or cease
+        maintenance of the App at any time without notice.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">11. Governing Law</p>
+      <p>
+        These terms are governed by the laws of Ghana, without regard to its
+        conflict of law provisions.
+      </p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">12. Contact Information</p>
+      <p>
+        For support or legal inquiries, please contact:
+        <a href="mailto:michaelnketia37@gmail.com">michaelnketia37@gmail.com</a>
+      </p>
+    </div>
+
+    <a class="view-link"
+       href="https://michaelnketia37-netizen.github.io/OrderWordsPuzzle-Legal/terms"
+       target="_blank" rel="noopener">
+      View Full Terms on GitHub ↗
+    </a>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 OrderWords Puzzle. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
